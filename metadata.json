@@ -1,0 +1,5 @@
+{
+  "name": "Wayback Machine Archiver",
+  "description": "A modern React application to browse, filter, and download website archives from the Wayback Machine. Features a smart Gemini-powered historical date assistant and client-side ZIP generation.",
+  "requestFramePermissions": []
+}
